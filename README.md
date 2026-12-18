@@ -1,14 +1,21 @@
 <h1 align="center">Olá, eu sou o Bruno 👋</h1>
-<p align="center">Desenvolvedor .NET · entusiasta de home lab</p>
+<p align="center">Desenvolvedor Full Stack Sênior · .NET · entusiasta de home lab</p>
 
 ---
 
 ### 🧑‍💻 Sobre mim
 
-- 💼 Trabalho no dia a dia com o ecossistema **.NET** (C#, ASP.NET e VB.NET)
-- 🏠 Tenho um **home lab** onde gosto de testar novas ferramentas, serviços e ideias
+- 💼 Mais de 7 anos de carreira, trabalhando no dia a dia com o ecossistema **.NET** (C#, ASP.NET e VB.NET)
+- 🏠 Tenho um **home lab** onde gosto de testar novas ferramentas e serviços, e brinco com projetos de **ESP32/Arduino**
 - 🌱 Começando a dar mais vida ao meu GitHub pessoal: os projetos da empresa não aparecem aqui
 - 📫 Fale comigo: [LinkedIn](https://www.linkedin.com/in/brunoluizdesouza/)
+
+---
+
+### 🎓 Formação
+
+- **Pós-graduação em Arquitetura de Sistemas .NET**, FIAP
+- **Bacharelado em Ciência da Computação**, UNIP
 
 ---
 
@@ -21,6 +28,14 @@
 ![ASP.NET](https://img.shields.io/badge/ASP.NET-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)
 ![VB.NET](https://img.shields.io/badge/VB.NET-00539C?style=for-the-badge&logo=dotnet&logoColor=white)
 
+**Front-end**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Bulma](https://img.shields.io/badge/Bulma-00D1B2?style=for-the-badge&logo=bulma&logoColor=white)
+
 **Banco de dados**
 
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
@@ -28,7 +43,11 @@
 ![Stored Procedures](https://img.shields.io/badge/Stored%20Procedures-%E2%9D%A4-CC2927?style=for-the-badge)
 ![Microsoft Access](https://img.shields.io/badge/Microsoft%20Access-A4373A?style=for-the-badge&logo=microsoftaccess&logoColor=white)
 
-Também já usei: ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+<sub>Também já usei: </sub>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
 ---
 
