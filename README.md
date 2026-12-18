@@ -43,7 +43,7 @@
 ![Stored Procedures](https://img.shields.io/badge/Stored%20Procedures-%E2%9D%A4-CC2927?style=for-the-badge)
 ![Microsoft Access](https://img.shields.io/badge/Microsoft%20Access-A4373A?style=for-the-badge&logo=microsoftaccess&logoColor=white)
 
-<sub>Também já usei: </sub>
+Também já usei:
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
